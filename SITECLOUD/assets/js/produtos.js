@@ -52,7 +52,7 @@ window.PRODUTOS = [
       "Bubballo Grape",
       "Strawberry Watermelon"
     ],
-    "ativo": true
+    "ativo": false
   },
   {
     "id": "produto-9",
@@ -102,7 +102,7 @@ window.PRODUTOS = [
       "Sakura Grape",
       "Strawberry Kiwi"
     ],
-    "ativo": true
+    "ativo": false
   },
   {
     "id": "produto-6",
