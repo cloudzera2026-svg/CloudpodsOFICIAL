@@ -15,7 +15,7 @@ window.PRODUTOS = [
       "Strawberry Ice",
       "Watermelon Ice"
     ],
-    "ativo": true
+    "ativo": false
   },
   {
     "id": "ignite-v250",
@@ -84,7 +84,7 @@ window.PRODUTOS = [
       "Cherry Pineapple",
       "Grapefruit Passion Guava"
     ],
-    "ativo": true,
+    "ativo": false,
     "precoDe": 129.99,
     "badge": "NEW",
     "destaque": true
