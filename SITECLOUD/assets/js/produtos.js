@@ -12,10 +12,10 @@ window.PRODUTOS = [
     "sabores": [
       "Icy Mint",
       "Sakura Grape",
-      "Strawberry Ice",
-      "Watermelon Ice"
+      "Strawberry Kiwi",
+      "Strawberry Watermelon"
     ],
-    "ativo": false
+    "ativo": true
   },
   {
     "id": "ignite-v250",
@@ -43,16 +43,12 @@ window.PRODUTOS = [
     "imagem": "assets\\img\\elfbar-te-30k.png",
     "precoDe": 109.99,
     "preco": 99.99,
-    "badge": "+ PUFFS",
+    "badge": "TOP 1",
     "destaque": true,
     "sabores": [
-      "Menthol",
-      "Cherry Strazz",
-      "Pineapple Ice",
-      "Bubballo Grape",
-      "Strawberry Watermelon"
+      "Bubballo Grape"
     ],
-    "ativo": false
+    "ativo": true
   },
   {
     "id": "produto-9",
@@ -146,6 +142,22 @@ window.PRODUTOS = [
       "Watermelon Ice + Blue Mint"
     ],
     "ativo": false,
+    "precoDe": 149.99,
+    "badge": "+ PUFFS",
+    "destaque": true
+  },
+  {
+    "id": "produto-10",
+    "nome": "Ignite V500 — 50.000 Puffs",
+    "descricao": "V500  o último lançamento da IGNITE para quem procura longa duração, praticidade e consistência em um único modelo, padrão CloudPods de sempre.",
+    "imagem": "assets\\img\\ignite-v500.png",
+    "preco": 139.99,
+    "sabores": [
+      "Green Apple",
+      "Banana Cherry",
+      "Green Apple Peach Kiwi"
+    ],
+    "ativo": true,
     "precoDe": 149.99,
     "badge": "+ PUFFS",
     "destaque": true
