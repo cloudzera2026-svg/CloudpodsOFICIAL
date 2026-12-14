@@ -48,7 +48,7 @@ window.PRODUTOS = [
     "sabores": [
       "Bubballo Grape"
     ],
-    "ativo": true
+    "ativo": false
   },
   {
     "id": "produto-9",
