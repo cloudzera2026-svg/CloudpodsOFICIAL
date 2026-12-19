@@ -15,7 +15,7 @@ window.PRODUTOS = [
       "Strawberry Kiwi",
       "Strawberry Watermelon"
     ],
-    "ativo": true
+    "ativo": false
   },
   {
     "id": "ignite-v250",
@@ -157,7 +157,7 @@ window.PRODUTOS = [
       "Banana Cherry",
       "Green Apple Peach Kiwi"
     ],
-    "ativo": true,
+    "ativo": false,
     "precoDe": 149.99,
     "badge": "+ PUFFS",
     "destaque": true
