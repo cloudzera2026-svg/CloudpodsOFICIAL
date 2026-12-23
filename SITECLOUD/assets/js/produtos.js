@@ -10,12 +10,11 @@ window.PRODUTOS = [
     "badge": "+ VENDIDO",
     "destaque": true,
     "sabores": [
-      "Icy Mint",
-      "Sakura Grape",
+      "Green Apple Passion Fruit Orange Guava",
       "Strawberry Kiwi",
       "Strawberry Watermelon"
     ],
-    "ativo": false
+    "ativo": true
   },
   {
     "id": "ignite-v250",
@@ -46,9 +45,10 @@ window.PRODUTOS = [
     "badge": "TOP 1",
     "destaque": true,
     "sabores": [
-      "Bubballo Grape"
+      "Bubballo Grape",
+      "Strawberry Ice"
     ],
-    "ativo": false
+    "ativo": true
   },
   {
     "id": "produto-9",
@@ -74,13 +74,11 @@ window.PRODUTOS = [
     "imagem": "assets\\img\\lost-35k.png",
     "preco": 109.99,
     "sabores": [
-      "Orange",
-      "Menthol",
       "Green Apple",
-      "Cherry Pineapple",
+      "Menthol",
       "Grapefruit Passion Guava"
     ],
-    "ativo": false,
+    "ativo": true,
     "precoDe": 129.99,
     "badge": "NEW",
     "destaque": true
@@ -139,9 +137,9 @@ window.PRODUTOS = [
     "sabores": [
       "Grape Ice + Mint Ice",
       "Straw Kiwi + Cherry Ice",
-      "Watermelon Ice + Blue Mint"
+      "Watermelon Ice + Straw Ice"
     ],
-    "ativo": false,
+    "ativo": true,
     "precoDe": 149.99,
     "badge": "+ PUFFS",
     "destaque": true
