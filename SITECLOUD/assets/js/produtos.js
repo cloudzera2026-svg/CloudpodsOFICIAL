@@ -10,9 +10,8 @@ window.PRODUTOS = [
     "badge": "+ VENDIDO",
     "destaque": true,
     "sabores": [
-      "Green Apple Passion Fruit Orange Guava",
-      "Strawberry Kiwi",
-      "Strawberry Watermelon"
+      "Green Apple",
+      "Passion Fruit Orange Guava"
     ],
     "ativo": true
   },
@@ -48,7 +47,7 @@ window.PRODUTOS = [
       "Bubballo Grape",
       "Strawberry Ice"
     ],
-    "ativo": true
+    "ativo": false
   },
   {
     "id": "produto-9",
@@ -139,7 +138,7 @@ window.PRODUTOS = [
       "Straw Kiwi + Cherry Ice",
       "Watermelon Ice + Straw Ice"
     ],
-    "ativo": true,
+    "ativo": false,
     "precoDe": 149.99,
     "badge": "+ PUFFS",
     "destaque": true
