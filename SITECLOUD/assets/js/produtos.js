@@ -3,7 +3,7 @@ window.PRODUTOS = [
   {
     "id": "elfbar-bc15k",
     "nome": "Elfbar BC — 15.000 Puffs",
-    "descricao": "A linha custo beneficio da marca, para você que procura a melhor opção e preço baixo. Qualidade ELFBAR.",
+    "descricao": "A linha custo beneficio da marca, para você que procura a melhor opção e preço baixo.",
     "imagem": "assets\\img\\elfbar-bc15k.png",
     "precoDe": 94.99,
     "preco": 74.99,
@@ -54,7 +54,7 @@ window.PRODUTOS = [
   {
     "id": "produto-11",
     "nome": "Black Sheep — 25.000 Puffs",
-    "descricao": "Novidade Black Sheep para vocês, com duração prolongada, praticidade e consistência em um único modelo, padrão CloudPods.",
+    "descricao": "Novidade Black Sheep para vocês, com duração prolongada, praticidade e consistência em um único modelo.",
     "imagem": "assets\\img\\blacksheep-25k.png",
     "preco": 94.99,
     "sabores": [
@@ -83,6 +83,22 @@ window.PRODUTOS = [
     "ativo": false
   },
   {
+    "id": "produto-8",
+    "nome": "Lost Mary — 35.000 Puffs",
+    "descricao": "Uma novidade da marca que sempre foi sensação no mercado mundial. Lost Mary, a novidade custo benefício que todos pediram. ",
+    "imagem": "assets\\img\\lost-35k.png",
+    "preco": 109.99,
+    "sabores": [
+      "Green Apple",
+      "Menthol",
+      "Grapefruit Passion Guava"
+    ],
+    "ativo": true,
+    "precoDe": 129.99,
+    "badge": "NEW",
+    "destaque": true
+  },
+  {
     "id": "produto-12",
     "nome": "Ignite V300 — 30.000 Puffs",
     "descricao": "O IGNITE V300 Black Edition, mostra na tela o nível de juice e a carga da bateria durante todo o uso.",
@@ -97,22 +113,6 @@ window.PRODUTOS = [
     ],
     "ativo": true,
     "precoDe": 129.99,
-    "destaque": true
-  },
-  {
-    "id": "produto-8",
-    "nome": "Lost Mary — 35.000 Puffs",
-    "descricao": "Uma novidade da marca que sempre foi sensação no mercado mundial. Lost Mary, a novidade custo benefício que todos pediram. ",
-    "imagem": "assets\\img\\lost-35k.png",
-    "preco": 109.99,
-    "sabores": [
-      "Green Apple",
-      "Menthol",
-      "Grapefruit Passion Guava"
-    ],
-    "ativo": true,
-    "precoDe": 129.99,
-    "badge": "NEW",
     "destaque": true
   },
   {
